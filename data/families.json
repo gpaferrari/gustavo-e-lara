@@ -100,11 +100,12 @@
       {
         "name": "Marido da Ana",
         "isChild": false,
-        "status": "pending"
+        "status": "declined",
+        "byAdmin": true
       }
     ],
     "recovered": true,
-    "updatedAt": "2026-11-30T17:12:01.190Z",
+    "updatedAt": "2026-11-30T17:12:04.254Z",
     "delivered": true,
     "deliveredAt": "2026-10-24T13:50:00.332Z",
     "displayName": "Daniela e família"
