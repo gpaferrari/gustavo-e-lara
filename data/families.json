@@ -652,7 +652,9 @@
         "isChild": false
       }
     ],
-    "createdAt": "2026-10-15T15:56:06.091Z"
+    "createdAt": "2026-10-15T15:56:06.091Z",
+    "delivered": true,
+    "deliveredAt": "2026-12-01T14:01:12.693Z"
   },
   {
     "id": "2031d9ae",
