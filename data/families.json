@@ -643,8 +643,9 @@
     "members": [
       {
         "name": "Tio Severino",
-        "status": "pending",
-        "isChild": false
+        "status": "confirmed",
+        "isChild": false,
+        "byAdmin": true
       },
       {
         "name": "Tia Isabel",
@@ -654,7 +655,8 @@
     ],
     "createdAt": "2026-10-15T15:56:06.091Z",
     "delivered": true,
-    "deliveredAt": "2026-12-01T14:01:12.693Z"
+    "deliveredAt": "2026-12-01T14:01:12.693Z",
+    "updatedAt": "2026-12-01T14:01:16.177Z"
   },
   {
     "id": "2031d9ae",
