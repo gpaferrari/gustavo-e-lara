@@ -763,11 +763,12 @@
       {
         "name": "Paulinho",
         "isChild": false,
-        "status": "pending"
+        "status": "confirmed",
+        "byAdmin": true
       }
     ],
     "createdAt": "2026-10-20T17:01:28.422Z",
-    "updatedAt": "2026-12-02T22:33:15.704Z",
+    "updatedAt": "2026-12-02T22:33:17.417Z",
     "delivered": true,
     "deliveredAt": "2026-11-01T19:34:43.345Z"
   },
