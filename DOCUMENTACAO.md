@@ -16,7 +16,7 @@ O projeto é uma aplicação web mobile-first construída com HTML/CSS/JS vanill
 ### 1. Website do Convite (`index.html`)
 - **Design Personalizado**: Tema baseado em bioinformática (hélice de DNA) e fé (Eclesiastes 4:12).
 - **Seções**: Hero, Nossa História, Detalhes do Evento, Lista de Presentes e RSVP.
-- **Lista de Presentes**: Magalu (lista oficial no *Quero de Casamento* — os presentes viram crédito no Cartão Listas Magalu, válido por 1 ano) e Havan.
+- **Lista de Presentes**: Havan (a lista da Magalu foi retirada do site em 12/2026).
 - **Contagem regressiva** no topo e **passo a passo da confirmação** com botões de agenda (Google / `casamento.ics`) e ajuda por WhatsApp.
 - **Lembrete de confirmação**: barra discreta no rodapé, mostrada uma vez por aparelho (até o prazo).
 - **Compartilhamento**: botão no rodapé que abre o menu nativo do celular ou copia o link no desktop.
