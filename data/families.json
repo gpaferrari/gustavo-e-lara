@@ -850,13 +850,15 @@
     "members": [
       {
         "name": "Isaura",
-        "status": "pending",
-        "isChild": false
+        "status": "confirmed",
+        "isChild": false,
+        "byAdmin": true
       }
     ],
     "createdAt": "2026-10-22T18:12:21.871Z",
     "delivered": true,
-    "deliveredAt": "2026-11-01T19:34:52.632Z"
+    "deliveredAt": "2026-11-01T19:34:52.632Z",
+    "updatedAt": "2026-12-08T23:11:08.302Z"
   },
   {
     "id": "2e7bf344",
