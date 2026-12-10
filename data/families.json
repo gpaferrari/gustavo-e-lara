@@ -978,22 +978,5 @@
       }
     ],
     "createdAt": "2026-12-08T23:18:36.698Z"
-  },
-  {
-    "id": "d098b163",
-    "familyName": "Otoniel e Grinaura",
-    "members": [
-      {
-        "name": "Otoniel",
-        "status": "pending",
-        "isChild": false
-      },
-      {
-        "name": "Grinaura",
-        "status": "pending",
-        "isChild": false
-      }
-    ],
-    "createdAt": "2026-12-08T23:19:32.945Z"
   }
 ]
