@@ -997,23 +997,6 @@
     "createdAt": "2026-12-08T23:19:32.945Z"
   },
   {
-    "id": "547bf8cb",
-    "familyName": "Enos e Susy",
-    "members": [
-      {
-        "name": "Enos",
-        "status": "pending",
-        "isChild": false
-      },
-      {
-        "name": "Susy",
-        "status": "pending",
-        "isChild": false
-      }
-    ],
-    "createdAt": "2026-12-08T23:20:16.322Z"
-  },
-  {
     "id": "6adadbe2",
     "familyName": "Maria Gonçalves",
     "members": [
