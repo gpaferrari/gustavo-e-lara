@@ -1014,23 +1014,6 @@
     "createdAt": "2026-12-08T23:20:16.322Z"
   },
   {
-    "id": "fd0828cd",
-    "familyName": "Efrain e Tereza",
-    "members": [
-      {
-        "name": "Efrain",
-        "status": "pending",
-        "isChild": false
-      },
-      {
-        "name": "Tereza",
-        "status": "pending",
-        "isChild": false
-      }
-    ],
-    "createdAt": "2026-12-08T23:21:45.641Z"
-  },
-  {
     "id": "6adadbe2",
     "familyName": "Maria Gonçalves",
     "members": [
