@@ -991,8 +991,9 @@
       },
       {
         "name": "Julia",
-        "status": "pending",
-        "isChild": false
+        "status": "confirmed",
+        "isChild": false,
+        "byAdmin": true
       },
       {
         "name": "Lais",
@@ -1006,6 +1007,6 @@
       }
     ],
     "createdAt": "2026-12-13T14:06:10.420Z",
-    "updatedAt": "2026-12-13T14:12:47.756Z"
+    "updatedAt": "2026-12-13T14:12:49.032Z"
   }
 ]
