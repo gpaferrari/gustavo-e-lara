@@ -1003,11 +1003,12 @@
       },
       {
         "name": "Fabio",
-        "status": "pending",
-        "isChild": false
+        "status": "confirmed",
+        "isChild": false,
+        "byAdmin": true
       }
     ],
     "createdAt": "2026-12-13T14:06:10.420Z",
-    "updatedAt": "2026-12-13T14:12:51.913Z"
+    "updatedAt": "2026-12-13T14:12:54.944Z"
   }
 ]
