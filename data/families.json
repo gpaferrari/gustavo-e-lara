@@ -985,8 +985,9 @@
     "members": [
       {
         "name": "Laura",
-        "status": "pending",
-        "isChild": false
+        "status": "confirmed",
+        "isChild": false,
+        "byAdmin": true
       },
       {
         "name": "Julia",
@@ -1004,6 +1005,7 @@
         "isChild": false
       }
     ],
-    "createdAt": "2026-12-13T14:06:10.420Z"
+    "createdAt": "2026-12-13T14:06:10.420Z",
+    "updatedAt": "2026-12-13T14:12:47.756Z"
   }
 ]
