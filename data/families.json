@@ -978,5 +978,32 @@
       }
     ],
     "createdAt": "2026-12-08T23:18:36.698Z"
+  },
+  {
+    "id": "ff459ab9",
+    "familyName": "Cerimonialista",
+    "members": [
+      {
+        "name": "Laura",
+        "status": "pending",
+        "isChild": false
+      },
+      {
+        "name": "Julia",
+        "status": "pending",
+        "isChild": false
+      },
+      {
+        "name": "Lais",
+        "status": "pending",
+        "isChild": false
+      },
+      {
+        "name": "Fabio",
+        "status": "pending",
+        "isChild": false
+      }
+    ],
+    "createdAt": "2026-12-13T14:06:10.420Z"
   }
 ]
