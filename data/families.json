@@ -682,8 +682,9 @@
     "members": [
       {
         "name": "Gabriela Freitas",
-        "status": "pending",
-        "isChild": false
+        "status": "confirmed",
+        "isChild": false,
+        "byAdmin": true
       },
       {
         "name": "Joao noivo",
@@ -693,7 +694,8 @@
     ],
     "createdAt": "2026-10-20T16:58:18.035Z",
     "delivered": true,
-    "deliveredAt": "2026-11-17T22:19:53.924Z"
+    "deliveredAt": "2026-11-17T22:19:53.924Z",
+    "updatedAt": "2026-12-18T16:13:53.806Z"
   },
   {
     "id": "afb219b8",
